@@ -189,14 +189,20 @@
         }
 
         .small-title {
-            color: var(--green);
-            font-size: 14px;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 3px;
-            margin-bottom: 20px;
-        }
+    color: var(--green);
+    font-size: 14px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
 
+.services-intro {
+    margin-bottom: 40px;
+}
+.services-intro {
+    margin-bottom: 40px;
+}
         .hero h1 {
             font-size: clamp(45px, 6vw, 78px);
             line-height: 1.02;
@@ -678,7 +684,55 @@
         .footer-brand span {
             color: var(--green);
         }
+/* FOOTER INFO */
 
+.footer-info {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+
+/* PAYMENT METHODS */
+
+.payment-methods {
+    text-align: center;
+}
+
+.payment-methods span {
+    display: block;
+    color: var(--gold);
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.payment-methods p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+
+/* FOOTER POLICIES */
+
+.footer-policies {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+}
+
+.footer-policies a {
+    color: var(--muted);
+    font-size: 13px;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.footer-policies a:hover {
+    color: var(--gold);
+}
         /* =========================
            MOBILE
         ========================= */
@@ -1027,18 +1081,14 @@
         E-commerce Services
     </h2>
 
-    <p>
-        Practical solutions designed to help your online business
-        look better, perform better and grow.
-    </p>
+    
 
 </div>
 
-                    <p>
-                        Practical solutions designed to help your online business
-                        look better, perform better and grow.
-                    </p>
-
+                  <p class="services-intro">
+    Practical solutions designed to help your online business
+    look better, perform better and grow.
+</p>
                 </div>
 
 
@@ -1508,11 +1558,13 @@
 
     <footer>
 
-        <div class="footer-inner">
+    <div class="footer-inner">
 
-            <div class="footer-brand">
-                Jidex<span>mahn</span>
-            </div>
+        <div class="footer-brand">
+            Jidex<span>mahn</span>
+        </div>
+
+        <div class="footer-info">
 
             <p>
                 © 2026 Jidexmahn. All rights reserved.
@@ -1524,7 +1576,27 @@
 
         </div>
 
-    </footer>
+        <div class="payment-methods">
+
+            <span>Payment Methods</span>
+
+            <p>
+                Wise · Revolut · Bank Transfer · Western Union
+            </p>
+
+        </div>
+
+        <div class="footer-policies">
+
+            <a href="portfolio/privacy-policy.html">Privacy Policy</a>
+            <a href="portfolio/terms-conditions.html">Terms & Conditions</a>
+            <a href="portfolio/refund-policy.html">Refund Policy</a>
+
+        </div>
+
+    </div>
+
+</footer>
 
 
     <script>
